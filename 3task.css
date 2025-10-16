@@ -1,0 +1,19 @@
+body { padding: 0; margin: 0; font-family: Arial, sans-serif; margin: 0; color: #222; background-color: #f8f9fa; }
+.navbar {
+    position: sticky;      
+    top: 0;               
+    z-index: 1000;         
+}
+
+    input:valid, select:valid {
+      border-color: #198754;
+    }
+    input:invalid:focus, select:invalid:focus {
+      border-color: #dc3545;
+    }
+    input:valid ~ .valid-feedback {
+      display: block;
+    }
+    input:invalid:focus ~ .invalid-feedback {
+      display: block;
+    }
